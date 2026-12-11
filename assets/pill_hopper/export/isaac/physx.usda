@@ -1,0 +1,172 @@
+#usda 1.0
+(
+    defaultPrim = "Asset"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @physics.usdc@
+    ]
+    upAxis = "Z"
+)
+
+over "Asset" (
+    customData = {
+        dictionary usdcraft = {
+            string physicsBackend = "physx"
+        }
+    }
+)
+{
+    over "Links"
+    {
+        over "gripper_bracket" (
+            prepend apiSchemas = ["PhysxArticulationAPI", "PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxArticulation:enabledSelfCollisions = 0
+            bool physxRigidBody:enableSpeculativeCCD = 1
+
+            over "Collisions"
+            {
+                over "bracket_shell"
+                {
+                    over "Geom"
+                    {
+                        over "gripper_bracket_obj" (
+                            prepend apiSchemas = ["PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            float physxConvexDecompositionCollision:errorPercentage = 1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 85
+                            float physxConvexDecompositionCollision:minThickness = 0.001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 0
+                        }
+                    }
+                }
+            }
+        }
+
+        over "hopper" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableSpeculativeCCD = 1
+
+            over "Collisions"
+            {
+                over "hopper_shell"
+                {
+                    over "Geom"
+                    {
+                        over "hopper_shell_obj" (
+                            prepend apiSchemas = ["PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            float physxConvexDecompositionCollision:errorPercentage = 1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 85
+                            float physxConvexDecompositionCollision:minThickness = 0.001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 0
+                        }
+                    }
+                }
+            }
+        }
+
+        over "feeder_roller" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableSpeculativeCCD = 1
+
+            over "Collisions"
+            {
+                over "feeder_roller"
+                {
+                    over "Geom"
+                    {
+                        over "feeder_roller_obj" (
+                            prepend apiSchemas = ["PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            float physxConvexDecompositionCollision:errorPercentage = 1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 85
+                            float physxConvexDecompositionCollision:minThickness = 0.001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 0
+                        }
+                    }
+                }
+            }
+        }
+
+        over "pill_01" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableSpeculativeCCD = 1
+        }
+
+        over "pill_02" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableSpeculativeCCD = 1
+        }
+
+        over "pill_03" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableSpeculativeCCD = 1
+        }
+
+        over "pill_04" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableSpeculativeCCD = 1
+        }
+
+        over "pill_05" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableSpeculativeCCD = 1
+        }
+
+        over "pill_06" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableSpeculativeCCD = 1
+        }
+    }
+
+    over "Joints"
+    {
+        over "feeder_roller" (
+            prepend apiSchemas = ["PhysxJointAxisAPI:angular"]
+            customData = {
+                dictionary usdcraft = {
+                    double physxArmature = 0.00012
+                    dictionary physxJointResistance = {
+                        double dynamicFrictionEffort = 0.0056
+                        string model = "effort"
+                        double staticFrictionEffort = 0.008
+                        double viscousFrictionCoefficient = 0
+                    }
+                }
+            }
+        )
+        {
+            float physxJointAxis:angular:armature = 0.00012
+            float physxJointAxis:angular:dynamicFrictionEffort = 0.0056
+            float physxJointAxis:angular:maxJointVelocity = 458.36624
+            float physxJointAxis:angular:staticFrictionEffort = 0.008
+            float physxJointAxis:angular:viscousFrictionCoefficient = 0
+        }
+    }
+}
+

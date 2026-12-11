@@ -1,0 +1,181 @@
+<robot name="pill_bottle">
+  <material name="amber_vial">
+    <color rgba="0.72 0.42 0.12 1" />
+    <usdcraft_pbr roughness="0.25" transmission="0.65" ior="1.5" />
+    </material>
+  <material name="tablet_white">
+    <color rgba="0.94 0.94 0.9 1" />
+    <usdcraft_pbr roughness="0.4" />
+    </material>
+  <link name="vial" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <origin xyz="1.18656e-17 2.4076e-18 0.0457589" rpy="0 0 0" />
+      <mass value="0.0508621" />
+      <inertia ixx="5.94069e-05" ixy="0" ixz="0" iyy="5.94069e-05" iyz="0" izz="1.99379e-05" />
+      </inertial>
+    <visual name="vial_shell">
+      <geometry>
+        <mesh filename="assets/meshes/pill_bottle.obj" usdcraft_normal_crease_deg="60" />
+        </geometry>
+      <material name="amber_vial">
+        <color rgba="0.72 0.42 0.12 1" />
+        <usdcraft_pbr roughness="0.25" transmission="0.65" ior="1.5" />
+        </material>
+      </visual>
+    <collision name="vial_shell">
+      <geometry>
+        <mesh filename="assets/meshes/pill_bottle.obj" usdcraft_normal_crease_deg="60" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_01" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_02" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_03" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_04" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_05" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_06" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <joint name="pill_01_seat" type="floating">
+    <origin xyz="0.012 0 0.008" rpy="0 0 0" />
+    <parent link="vial" />
+    <child link="pill_01" />
+    </joint>
+  <joint name="pill_02_seat" type="floating">
+    <origin xyz="0.006 0.0103923 0.008" rpy="0 0 0" />
+    <parent link="vial" />
+    <child link="pill_02" />
+    </joint>
+  <joint name="pill_03_seat" type="floating">
+    <origin xyz="-0.006 0.0103923 0.008" rpy="0 0 0" />
+    <parent link="vial" />
+    <child link="pill_03" />
+    </joint>
+  <joint name="pill_04_seat" type="floating">
+    <origin xyz="-0.012 1.46958e-18 0.008" rpy="0 0 0" />
+    <parent link="vial" />
+    <child link="pill_04" />
+    </joint>
+  <joint name="pill_05_seat" type="floating">
+    <origin xyz="-0.006 -0.0103923 0.008" rpy="0 0 0" />
+    <parent link="vial" />
+    <child link="pill_05" />
+    </joint>
+  <joint name="pill_06_seat" type="floating">
+    <origin xyz="0.006 -0.0103923 0.008" rpy="0 0 0" />
+    <parent link="vial" />
+    <child link="pill_06" />
+    </joint>
+  </robot>

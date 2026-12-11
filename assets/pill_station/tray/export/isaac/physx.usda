@@ -1,0 +1,50 @@
+#usda 1.0
+(
+    defaultPrim = "Asset"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @physics.usdc@
+    ]
+    upAxis = "Z"
+)
+
+over "Asset" (
+    customData = {
+        dictionary usdcraft = {
+            string physicsBackend = "physx"
+        }
+    }
+)
+{
+    over "Links"
+    {
+        over "tray" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableSpeculativeCCD = 1
+
+            over "Collisions"
+            {
+                over "tray_body"
+                {
+                    over "Geom"
+                    {
+                        over "pill_tray_obj" (
+                            prepend apiSchemas = ["PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            float physxConvexDecompositionCollision:errorPercentage = 1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 256
+                            float physxConvexDecompositionCollision:minThickness = 0.001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 0
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

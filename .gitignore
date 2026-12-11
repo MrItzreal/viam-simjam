@@ -1,0 +1,24 @@
+# Local Python environments (~56MB here, ~1.8GB inside USDCraft)
+.venv/
+venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# CadQuery rebuild cache. Exported meshes and USD stay in the repo.
+.cadquery_cache/
+
+# Secrets. Keep tracked examples.
+.env
+.env.*
+!.env.example
+
+# Separate clone of https://github.com/NVlabs/USDCraft (Apache-2.0).
+# Recreate with: git clone https://github.com/NVlabs/USDCraft.git third_party/USDCraft
+third_party/

@@ -1,0 +1,173 @@
+{
+  "artifacts": {
+    "assets/meshes/pill_bottle.obj": "f0ee573c0fb8bda2a3b243b9edb25778793a12d2e66fcde87995714c8204a397",
+    "isaac/asset.usda": "fbedde92f150167c36b91a1d00f5468d1e39b39eea3dbf4bae12c5b63a1625f0",
+    "isaac/model.usdc": "eeacab61a4942ca8c28662f3c1f399be926c961cec9cd9ab327294de08d7260d",
+    "isaac/model_newton.usdc": "3282f977d1db2463a0511d8c9c4d39cacc051faf64f9e56bff60f117643f3294",
+    "isaac/mujoco.usda": "d7428e601d76a0671ad978bf41d044d12081ca894295d62acc7ec24722deff21",
+    "isaac/physics.usdc": "f7c31cd4781c83d9503243fc44f4fc02388b2c5a9a203329011ffe290a644719",
+    "isaac/physx.usda": "8296915f6a39b33189258f43f4a0e6ede3e92690b9d346aa63dbb8ca8cc4ccdc",
+    "model.urdf": "943201e472ff81124849d67c60d4c97b542d04e10aba514ea08aeef4d72a2150",
+    "model.usdz": "f50af9a2db12b09faa3ff4c4ba948191d6f9feb3aaa56e06ac9a95f6061459ec"
+  },
+  "asset_structure": {
+    "asset_structure_version": "3.0",
+    "entries": {
+      "newton": "isaac/model_newton.usdc",
+      "physx": "isaac/model.usdc"
+    },
+    "entrypoints_flattened": true,
+    "interface_usd": "isaac/asset.usda",
+    "layers": {
+      "interface": "isaac/asset.usda",
+      "newton_mjc": "isaac/mujoco.usda",
+      "physics": "isaac/physics.usdc",
+      "physx": "isaac/physx.usda"
+    },
+    "physics_backends": [
+      "physx",
+      "newton"
+    ],
+    "profile": "minimal_shared_physics",
+    "shared_usdz": "model.usdz",
+    "usdz_backend": "physx"
+  },
+  "checks_run": [
+    "urdf_export",
+    "usd_strict",
+    "physx_usd_strict",
+    "newton_usd_strict",
+    "usd_dependency_closure"
+  ],
+  "metrics": {
+    "asset_structure": {
+      "entrypoints_flattened": true,
+      "interface_usd": "isaac/asset.usda",
+      "layers": {
+        "newton_mjc": "isaac/mujoco.usda",
+        "physics": "isaac/physics.usdc",
+        "physx": "isaac/physx.usda"
+      },
+      "profile": "minimal_shared_physics",
+      "version": "3.0"
+    },
+    "authoring_relation_count": 6,
+    "backend_validation": {
+      "newton": {
+        "checks": [
+          "stage_open",
+          "default_prim",
+          "z_up",
+          "meters",
+          "kilograms",
+          "reusable_asset_no_scene",
+          "finite_authored_values",
+          "dependencies_resolved",
+          "relative_asset_paths",
+          "vendor_namespace_isolation",
+          "physics_graph_acyclic",
+          "joint_parent_child_order",
+          "articulation_root_coverage",
+          "articulation_root_body_binding",
+          "newton_schema_consistency",
+          "mass_inertia_or_collision_derivation",
+          "collider_dimensions",
+          "collider_scale"
+        ],
+        "runtime_status": "not_run",
+        "status": "success"
+      },
+      "physx": {
+        "checks": [
+          "stage_open",
+          "default_prim",
+          "z_up",
+          "meters",
+          "kilograms",
+          "reusable_asset_no_scene",
+          "finite_authored_values",
+          "dependencies_resolved",
+          "relative_asset_paths",
+          "vendor_namespace_isolation",
+          "physics_graph_acyclic",
+          "joint_parent_child_order",
+          "articulation_root_coverage",
+          "articulation_root_body_binding",
+          "physx_schema_consistency"
+        ],
+        "runtime_status": "not_run",
+        "status": "success"
+      }
+    },
+    "body_model_counts": {
+      "flexible_1d": 0,
+      "rigid": 7,
+      "surface_deformable": 0,
+      "volume_deformable": 0
+    },
+    "collision_geometry_derivation_enabled": true,
+    "collision_shape_counts": {
+      "deformable_live": 0,
+      "deformable_rest_shape": 0,
+      "rigid_runtime": 7
+    },
+    "floating_placement_count": 6,
+    "joint_count": 0,
+    "newton_armature_joints": 0,
+    "part_count": 7,
+    "physics_material_count": 2,
+    "prim_count": 62,
+    "rest_support": {
+      "center_of_mass_m": [
+        2.7275890148942646e-19,
+        5.615624442429368e-20,
+        0.050735735011873694
+      ],
+      "com_outside_support_m": 0.0,
+      "support_colliders": [
+        "vial/vial_shell"
+      ],
+      "support_points": 189,
+      "tips_over": false
+    },
+    "visual_material_count": 2
+  },
+  "model_path": "/Users/callmeizzy/viam-simjam/assets/pill_station/bottle/model.py",
+  "notes": [
+    "UsdPreviewSurface has no transmission input; material transmission is approximated by reducing opacity: amber_vial"
+  ],
+  "schema_version": 2,
+  "signal_bundle": {
+    "signals": [],
+    "status": "success",
+    "summary": "status=success failures=0 warnings=0 notes=0\nCompile passed cleanly."
+  },
+  "status": "success",
+  "usd_dependency_closure": {
+    "isaac/asset.usda": [
+      "isaac/asset.usda",
+      "isaac/mujoco.usda",
+      "isaac/physics.usdc",
+      "isaac/physx.usda"
+    ],
+    "isaac/model.usdc": [
+      "isaac/model.usdc"
+    ],
+    "isaac/model_newton.usdc": [
+      "isaac/model_newton.usdc"
+    ],
+    "isaac/mujoco.usda": [
+      "isaac/mujoco.usda",
+      "isaac/physics.usdc"
+    ],
+    "isaac/physics.usdc": [
+      "isaac/physics.usdc"
+    ],
+    "isaac/physx.usda": [
+      "isaac/physics.usdc",
+      "isaac/physx.usda"
+    ]
+  },
+  "validation_profile": "generation",
+  "warnings": []
+}

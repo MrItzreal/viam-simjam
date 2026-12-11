@@ -1,0 +1,27 @@
+<robot name="pill_tray">
+  <material name="tray_white">
+    <color rgba="0.92 0.93 0.94 1" />
+    <usdcraft_pbr roughness="0.45" />
+    </material>
+  <link name="tray" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <origin xyz="-3.40038e-18 -8.38861e-19 0.00593495" rpy="0 0 0" />
+      <mass value="0.344574" />
+      <inertia ixx="0.000934485" ixy="0" ixz="0" iyy="0.000934485" iyz="0" izz="0.0018607" />
+      </inertial>
+    <visual name="tray_body">
+      <geometry>
+        <mesh filename="assets/meshes/pill_tray.obj" usdcraft_normal_crease_deg="60" />
+        </geometry>
+      <material name="tray_white">
+        <color rgba="0.92 0.93 0.94 1" />
+        <usdcraft_pbr roughness="0.45" />
+        </material>
+      </visual>
+    <collision name="tray_body">
+      <geometry>
+        <mesh filename="assets/meshes/pill_tray.obj" usdcraft_normal_crease_deg="60" />
+        </geometry>
+      </collision>
+    </link>
+  </robot>

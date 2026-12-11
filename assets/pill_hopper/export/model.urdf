@@ -1,0 +1,243 @@
+<robot name="pill_hopper">
+  <material name="bracket_aluminum">
+    <color rgba="0.72 0.74 0.76 1" />
+    <usdcraft_pbr metallic="0.85" roughness="0.35" />
+    </material>
+  <material name="hopper_black">
+    <color rgba="0.12 0.13 0.14 1" />
+    <usdcraft_pbr roughness="0.55" />
+    </material>
+  <material name="roller_orange">
+    <color rgba="0.92 0.42 0.08 1" />
+    <usdcraft_pbr roughness="0.45" />
+    </material>
+  <material name="tablet_white">
+    <color rgba="0.94 0.94 0.9 1" />
+    <usdcraft_pbr roughness="0.4" />
+    </material>
+  <link name="gripper_bracket" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <origin xyz="0.0832685 0.0227805 0.0721965" rpy="0 0 0" />
+      <mass value="0.691402" />
+      <inertia ixx="0.00355005" ixy="0" ixz="0" iyy="0.00382087" iyz="0" izz="0.00260587" />
+      </inertial>
+    <visual name="bracket_shell">
+      <geometry>
+        <mesh filename="assets/meshes/gripper_bracket.obj" usdcraft_normal_crease_deg="60" />
+        </geometry>
+      <material name="bracket_aluminum">
+        <color rgba="0.72 0.74 0.76 1" />
+        <usdcraft_pbr metallic="0.85" roughness="0.35" />
+        </material>
+      </visual>
+    <collision name="bracket_shell">
+      <geometry>
+        <mesh filename="assets/meshes/gripper_bracket.obj" usdcraft_normal_crease_deg="60" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="hopper" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <origin xyz="0.144848 -2.20604e-05 0.12602" rpy="0 0 0" />
+      <mass value="0.251599" />
+      <inertia ixx="0.000512027" ixy="0" ixz="0" iyy="0.00101523" iyz="0" izz="0.00101059" />
+      </inertial>
+    <visual name="hopper_shell">
+      <geometry>
+        <mesh filename="assets/meshes/hopper_shell.obj" usdcraft_normal_crease_deg="60" />
+        </geometry>
+      <material name="hopper_black">
+        <color rgba="0.12 0.13 0.14 1" />
+        <usdcraft_pbr roughness="0.55" />
+        </material>
+      </visual>
+    <collision name="hopper_shell">
+      <geometry>
+        <mesh filename="assets/meshes/hopper_shell.obj" usdcraft_normal_crease_deg="60" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="feeder_roller" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <origin xyz="0 0 0" rpy="-1.5708 0 0" />
+      <mass value="0.0149294" />
+      <inertia ixx="1.67209e-06" ixy="0" ixz="0" iyy="1.67209e-06" iyz="0" izz="2.98588e-06" />
+      </inertial>
+    <visual name="feeder_roller">
+      <geometry>
+        <mesh filename="assets/meshes/feeder_roller.obj" usdcraft_normal_crease_deg="60" />
+        </geometry>
+      <material name="roller_orange">
+        <color rgba="0.92 0.42 0.08 1" />
+        <usdcraft_pbr roughness="0.45" />
+        </material>
+      </visual>
+    <collision name="feeder_roller">
+      <geometry>
+        <mesh filename="assets/meshes/feeder_roller.obj" usdcraft_normal_crease_deg="60" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_01" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_02" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_03" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_04" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_05" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <link name="pill_06" usdcraft_body_model="rigid" usdcraft_body_realization="native">
+    <inertial>
+      <mass value="0.000321699" />
+      <inertia ixx="2.05887e-09" ixy="0" ixz="0" iyy="2.05887e-09" iyz="0" izz="2.05887e-09" />
+      </inertial>
+    <visual name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      <material name="tablet_white">
+        <color rgba="0.94 0.94 0.9 1" />
+        <usdcraft_pbr roughness="0.4" />
+        </material>
+      </visual>
+    <collision name="tablet">
+      <geometry>
+        <sphere radius="0.004" />
+        </geometry>
+      </collision>
+    </link>
+  <joint name="bracket_to_hopper" type="fixed">
+    <parent link="gripper_bracket" />
+    <child link="hopper" />
+    </joint>
+  <joint name="feeder_roller" type="revolute">
+    <origin xyz="0.2 0 0.127" rpy="0 0 0" />
+    <parent link="hopper" />
+    <child link="feeder_roller" />
+    <axis xyz="0 1 0" />
+    <limit effort="0.2" velocity="8" lower="-12.5664" upper="12.5664" />
+    <dynamics damping="0" friction="0.008" />
+    </joint>
+  <joint name="pill_01_seat" type="floating">
+    <origin xyz="0.14 0 0.145" rpy="0 0 0" />
+    <parent link="gripper_bracket" />
+    <child link="pill_01" />
+    </joint>
+  <joint name="pill_02_seat" type="floating">
+    <origin xyz="0.14 0.0155885 0.136" rpy="0 0 0" />
+    <parent link="gripper_bracket" />
+    <child link="pill_02" />
+    </joint>
+  <joint name="pill_03_seat" type="floating">
+    <origin xyz="0.14 0.0155885 0.118" rpy="0 0 0" />
+    <parent link="gripper_bracket" />
+    <child link="pill_03" />
+    </joint>
+  <joint name="pill_04_seat" type="floating">
+    <origin xyz="0.14 2.20436e-18 0.109" rpy="0 0 0" />
+    <parent link="gripper_bracket" />
+    <child link="pill_04" />
+    </joint>
+  <joint name="pill_05_seat" type="floating">
+    <origin xyz="0.14 -0.0155885 0.118" rpy="0 0 0" />
+    <parent link="gripper_bracket" />
+    <child link="pill_05" />
+    </joint>
+  <joint name="pill_06_seat" type="floating">
+    <origin xyz="0.14 -0.0155885 0.136" rpy="0 0 0" />
+    <parent link="gripper_bracket" />
+    <child link="pill_06" />
+    </joint>
+  </robot>
